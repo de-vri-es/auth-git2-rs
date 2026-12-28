@@ -1,4 +1,4 @@
-# Unreleased
+# Version 0.6.1 - 2026-12-28
 - [add][minor] Extend supported `git2` versions to `v0.21.x` to `v0.22.x`.
 
 # Version 0.6.0 - 2026-05-19
